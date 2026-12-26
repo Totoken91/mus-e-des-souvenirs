@@ -1,0 +1,15 @@
+from kit import *
+# communs
+mat('gold',col=(.83,.58,.24),rough=.28,metal=1)
+mat('goldpaint',col=(.72,.50,.22),rough=.42,metal=.85)
+mat('brass',col=(.78,.55,.26),rough=.22,metal=1)
+mat('black',col=(.02,.02,.022),rough=.4)
+mat('iron',col=(.05,.05,.055),rough=.5,metal=.8)
+mat('steel',col=(.6,.61,.63),rough=.3,metal=1)
+mat('white',tex='white_stucco',tint=(1.02,1,.97),tile=2.5,rough=.8)
+mat('marble',tex='marble_01',tint=(1.15,1.12,1.06),tile=3.2,rough=.28,nrm=.5)
+mat('greymarble',tex='slab_tiles',tint=(1.2,1.2,1.25),tile=3,rough=.25)
+mat('parquet',tex='herringbone_parquet',tint=(.95,.8,.66),tile=3.0,rough=.34,refl=.10)
+mat('walnut',tex='dark_wood',tint=(.75,.62,.55),tile=1.6,rough=.4)
+mat('panel',tex='wooden_panels',tint=(1,.85,.8),tile=2.2,rough=.42)
+mat('portal',col=(.02,.02,.02),fx='portal')

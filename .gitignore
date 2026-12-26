@@ -1,0 +1,14 @@
+node_modules/
+venv/
+__pycache__/
+# re-téléchargés par tools/fetch.py (environ 670 Mo)
+assets/hdr/
+assets/mod/
+assets/tex/*
+!assets/tex/deco_*
+!assets/tex/glace_*
+!assets/tex/metrotile_*
+!assets/tex/persan_*
+# captures de test
+out/*.png
+out/*.jpg

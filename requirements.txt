@@ -1,0 +1,6 @@
+# Python 3.11 pour Blender (bl/). Les autres scripts marchent avec un Python plus récent.
+bpy==4.2.0
+numpy
+opencv-python-headless
+Pillow
+playwright
